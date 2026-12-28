@@ -4,25 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Digital Portfolio | Chu Quang Minh</title>
-    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
-    <!-- Font Awesome Icons -->
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-    <!-- Link CSS -->
+
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- Ánh sáng nền trang trí -->
     <div class="bg-glow glow-1"></div>
     <div class="bg-glow glow-2"></div>
 
-    <!-- ==================== THANH ĐIỀU HƯỚNG ==================== -->
     <header>
       <div class="nav-container">
         <a href="#about" class="logo">
@@ -44,7 +44,6 @@
       </div>
     </header>
 
-    <!-- ==================== PHẦN 1: TRANG GIỚI THIỆU (ABOUT ME) ==================== -->
     <section id="about">
       <div class="hero reveal">
         <div>
@@ -65,10 +64,9 @@
 
           <p class="hero-desc">
             Sinh viên ngành <strong>Vật lý học</strong> tại Trường Đại học Khoa
-            học Tự nhiên – ĐHQGHN (VNU-HUS). Đam mê khám phá thế giới Quang học
-            lượng tử, lập trình giao diện web và ứng dụng các công cụ Trí tuệ
-            nhân tạo (AI) để tối ưu hóa việc học tập cũng như nghiên cứu khoa
-            học.
+            học Tự nhiên – ĐHQGHN. Đam mê khám phá thế giới Quang học lượng tử,
+            lập trình giao diện web và ứng dụng các công cụ Trí tuệ nhân tạo
+            (AI) để tối ưu hóa việc học tập cũng như nghiên cứu khoa học.
           </p>
 
           <div class="btn-group">
@@ -81,7 +79,6 @@
           </div>
         </div>
 
-        <!-- KHUNG ẢNH ĐẠI DIỆN CÁ NHÂN -->
         <div class="avatar-card">
           <div class="avatar-img-wrapper">
             <img src="img/face.jpg" alt="Ảnh đại diện" />
@@ -124,7 +121,6 @@
         </div>
       </div>
 
-      <!-- 3 MỤC TIÊU YÊU CẦU TRONG TRANG ABOUT ME -->
       <div class="about-grid reveal">
         <!-- 1. Bản thân -->
         <div class="info-card">
@@ -141,14 +137,13 @@
               <i class="fa-solid fa-angle-right"></i>
               <span
                 ><strong>Ngành học:</strong> Vật lý học – ĐH Khoa học Tự nhiên
-                (VNU-HUS)</span
-              >
+              </span>
             </li>
             <li>
               <i class="fa-solid fa-angle-right"></i>
               <span
-                ><strong>Sở thích:</strong> Nghiên cứu vật lý, viết code, thể
-                thao , nghe nhạc ...</span
+                ><strong>Sở thích:</strong> Nghiên cứu vật lý,viết code,thể
+                thao,nghe nhạc...</span
               >
             </li>
           </ul>
@@ -163,8 +158,7 @@
               <i class="fa-solid fa-angle-right"></i>
               <span
                 >Xây dựng nền tảng vững chắc về Vật lý đại cương và chuyên sâu
-                theo hướng
-                <strong>Quang học lượng tử (Quantum Optics)</strong>.</span
+                theo hướng <strong>Quang học lượng tử </strong>.</span
               >
             </li>
             <li>
@@ -201,7 +195,6 @@
       </div>
     </section>
 
-    <!-- ==================== PHẦN 2: TRANG DỰ ÁN (6 BÀI TẬP CUỐI KÌ) ==================== -->
     <section id="projects">
       <div class="section-header reveal">
         <span class="section-badge">Bước 2 • Sản phẩm học tập</span>
@@ -212,7 +205,6 @@
         </p>
       </div>
 
-      <!-- Bộ lọc nhanh theo từng bài tập -->
       <div class="filter-tabs reveal">
         <button class="filter-btn active" onclick="filterProjects('all', this)">
           Tất cả (6 Bài)
@@ -238,7 +230,6 @@
       </div>
 
       <div class="projects-list">
-        <!-- ==================== BÀI TẬP 1 (CHƯƠNG 1 - MỤC 1.4) ==================== -->
         <article class="project-card reveal" data-category="bai1">
           <div class="project-header">
             <div>
@@ -310,7 +301,6 @@
           </div>
         </article>
 
-        <!-- ==================== BÀI TẬP 2 (CHƯƠNG 2 - MỤC 2.4) ==================== -->
         <article class="project-card reveal" data-category="bai2">
           <div class="project-header">
             <div>
@@ -336,7 +326,7 @@
                 <ul>
                   <li>
                     <strong>Chủ đề quan tâm:</strong> Ứng dụng Quang học lượng
-                    tử (Quantum Optics) và Điện toán lượng tử.
+                    tử và Điện toán lượng tử.
                   </li>
                   <li>
                     <strong>Toán tử đã sử dụng:</strong> <br /><span
@@ -374,7 +364,6 @@
               </div>
             </div>
 
-            <!-- CHÈN ẢNH CHỤP MÀN HÌNH KẾT QUẢ TÌM KIẾM -->
             <div style="display: flex; flex-direction: column; row-gap: 1.25em">
               <div class="media-placeholder">
                 <img
@@ -402,7 +391,6 @@
           </div>
         </article>
 
-        <!-- ==================== BÀI TẬP 3 (CHƯƠNG 3 - MỤC 3.4) ==================== -->
         <article class="project-card reveal" data-category="bai3">
           <div class="project-header">
             <div>
@@ -470,15 +458,13 @@
                   Phiên bản cải thiện cho kết quả có cấu trúc rõ ràng, đúng
                   trình độ đại học và sát nhu cầu ôn tập hơn hẳn vì đã áp dụng
                   công thức viết Prompt chuẩn: xác định
-                  <strong>Vai trò (Role)</strong>,
-                  <strong>Ngữ cảnh (Context)</strong>,
-                  <strong>Nhiệm vụ cụ thể (Task)</strong> và
-                  <strong>Định dạng đầu ra (Format)</strong>.
+                  <strong>Vai trò</strong>, <strong>Ngữ cảnh </strong>,
+                  <strong>Nhiệm vụ cụ thể</strong> và
+                  <strong>Định dạng đầu ra </strong>.
                 </p>
               </div>
             </div>
 
-            <!-- CHÈN ẢNH CHỤP MÀN HÌNH KẾT QUẢ GEMINI / CHATGPT -->
             <div style="display: flex; flex-direction: column; gap: 1.25rem">
               <div class="media-placeholder">
                 <a href="https://files.catbox.moe/8pnukd.png" target="_blank">
@@ -523,7 +509,6 @@
           </div>
         </article>
 
-        <!-- ==================== BÀI TẬP 4 (CHƯƠNG 4 - MỤC 4.4) ==================== -->
         <article class="project-card reveal" data-category="bai4">
           <div class="project-header">
             <div>
@@ -569,8 +554,8 @@
                     <strong>Theo dõi tiến độ:</strong> Chia làm 4 cột trạng
                     thái:
                     <em
-                      >Cần làm (To Do) → Đang thực hiện (In Progress) → Đang
-                      kiểm duyệt (Review) → Hoàn thành (Done)</em
+                      >Cần làm (To Do) → Đang thực hiện → Đang kiểm duyệt
+                      (Review) → Hoàn thành (Done)</em
                     >.
                   </li>
                   <li>
@@ -582,7 +567,6 @@
               </div>
             </div>
 
-            <!-- CHÈN ẢNH CHỤP MÀN HÌNH KHÔNG GIAN LÀM VIỆC TRELLO -->
             <div class="media-placeholder">
               <img
                 src="./img/trello.jpg"
@@ -597,7 +581,6 @@
           </div>
         </article>
 
-        <!-- ==================== BÀI TẬP 5 (CHƯƠNG 5 - MỤC 5.4) ==================== -->
         <article class="project-card reveal" data-category="bai5">
           <div class="project-header">
             <div>
@@ -651,7 +634,7 @@
               </div>
             </div>
 
-            <div style="display: flex; flex-direction: column; row-gap: 1.25em">
+            <div style="display: flex; flex-direction: column; row-gap: 2.25em">
               <div class="media-placeholder">
                 <div
                   style="
@@ -705,7 +688,6 @@
           </div>
         </article>
 
-        <!-- ==================== BÀI TẬP 6 (CHƯƠNG 6 - MỤC 6.4) ==================== -->
         <article class="project-card reveal" data-category="bai6">
           <div class="project-header">
             <div>
@@ -803,7 +785,6 @@
       </div>
     </section>
 
-    <!-- ==================== PHẦN 3: TRANG TỔNG KẾT (CONCLUSION) ==================== -->
     <section id="conclusion">
       <div class="section-header reveal">
         <span class="section-badge">Bước 3 • Hoàn thiện Portfolio</span>
@@ -823,11 +804,11 @@
           <h3>Trải nghiệm & Cảm nhận cá nhân</h3>
 
           <p style="color: var(--text-secondary); font-size: 0.95rem">
-            Quá trình tự tay thiết kế và viết code HTML/CSS cho trang Portfolio
-            này là một trải nghiệm vô cùng thú vị. Thay vì chỉ làm các bài tập
-            rời rạc, việc kết nối cả 6 bài tập vào một website thống nhất giúp
-            mình nhìn thấy bức tranh toàn cảnh về năng lực công nghệ số của bản
-            thân.
+            Quá trình thiết kế và viết code HTML/CSS cộng với sự hỗ trợ của AI
+            cho trang Portfolio này là một trải nghiệm vô cùng thú vị. Thay vì
+            chỉ làm các bài tập rời rạc, việc kết nối cả 6 bài tập vào một
+            website thống nhất giúp mình nhìn thấy bức tranh toàn cảnh về năng
+            lực công nghệ số của bản thân.
           </p>
         </div>
 
@@ -876,7 +857,7 @@
             "
           >
             <strong>• Tâm đắc nhất:</strong> Được biết thêm nhiều công cụ mới
-            trong việc hỗ trợ viết lách , làm slide , video , 3D.
+            trong việc hỗ trợ viết lách,làm slide,video,3D.
           </p>
           <p style="color: var(--text-secondary); font-size: 0.95rem">
             <strong>• Thách thức:</strong> Sử dụng AI có trách nhiệm , luôn kiểm
@@ -886,7 +867,6 @@
       </div>
     </section>
 
-    <!-- ==================== CHÂN TRANG (FOOTER) ==================== -->
     <footer>
       <p>
         <strong>Digital Portfolio</strong> • Học phần: Nhập môn Công nghệ số và
@@ -897,7 +877,6 @@
       </p>
     </footer>
 
-    <!-- ==================== LIGHTBOX PHÓNG TO ẢNH ==================== -->
     <div class="lightbox" id="lightbox" onclick="closeLightbox()">
       <span class="lightbox-close">&times;</span>
       <img id="lightboxImg" src="" alt="Phóng to ảnh" />

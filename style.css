@@ -1,4 +1,4 @@
-/* ==================== BIẾN MÀU SẮC  ==================== */
+
 :root[data-theme="dark"] {
   --bg-primary: #0b1120;
   --bg-secondary: #111827;
@@ -37,7 +37,7 @@
 }
 
 body {
-  font-family: "Plus Jakarta Sans", sans-serif;
+  font-family: "Roboto", sans-serif;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.7;
@@ -71,7 +71,7 @@ body {
   right: -150px;
 }
 
-/* ==================== THANH ĐIỀU HƯỚNG (NAVBAR) ==================== */
+
 header {
   position: fixed;
   top: 0;
@@ -164,7 +164,7 @@ header {
   border-color: var(--accent-primary);
 }
 
-/* ==================== BỐ CỤC CHUNG ==================== */
+
 section {
   max-width: 1200px;
   margin: 0 auto;
@@ -214,7 +214,7 @@ section {
   transform: translateY(0);
 }
 
-/* ==================== 1. TRANG GIỚI THIỆU (ABOUT ME) ==================== */
+
 .hero {
   min-height: 92vh;
   display: grid;
@@ -412,7 +412,7 @@ section {
   font-size: 0.8rem;
 }
 
-/* ==================== 2. TRANG DỰ ÁN (6 BÀI TẬP) ==================== */
+
 .filter-tabs {
   display: flex;
   justify-content: center;
@@ -573,7 +573,7 @@ section {
 .prompt-box {
   padding: 1rem;
   border-radius: 0.85rem;
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Roboto", sans-serif;
   font-size: 0.85rem;
   border: 1px solid var(--border-color);
 }
@@ -589,7 +589,7 @@ section {
 }
 
 .code-pill {
-  font-family: "JetBrains Mono", monospace;
+  font-family: "Roboto", sans-serif;
   background: var(--code-bg);
   color: var(--accent-primary);
   padding: 0.15rem 0.5rem;
@@ -632,14 +632,13 @@ section {
   margin-top: 2px;
 }
 
-/* ==================== 3. TRANG TỔNG KẾT (CONCLUSION) ==================== */
+
 .conclusion-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 1.5rem;
 }
 
-/* ==================== MODAL PHÓNG TO ẢNH (LIGHTBOX) ==================== */
 .lightbox {
   position: fixed;
   inset: 0;
@@ -672,7 +671,7 @@ section {
   cursor: pointer;
 }
 
-/* ==================== FOOTER ==================== */
+
 footer {
   text-align: center;
   padding: 3rem 2rem;
@@ -682,7 +681,7 @@ footer {
   margin-top: 4rem;
 }
 
-/* ==================== RESPONSIVE ==================== */
+
 @media (max-width: 900px) {
   .hero,
   .project-body,

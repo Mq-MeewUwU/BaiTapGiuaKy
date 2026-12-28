@@ -1,7 +1,7 @@
-// 1. Hiệu ứng gõ chữ (Typing Animation)
+
 const phrases = [
-  "Sinh viên Vật lý học @ VNU-HUS",
-  "Định hướng Quang học lượng tử (Quantum Optics)",
+  "Sinh viên Vật lý học ",
+  "Định hướng Quang học lượng tử",
   "Ứng dụng Công nghệ số & Trí tuệ nhân tạo",
   "Digital Portfolio Project",
 ];
@@ -34,7 +34,7 @@ function typeEffect() {
 }
 typeEffect();
 
-// 2. Hiệu ứng cuộn trang xuất hiện (Scroll Reveal)
+
 const revealElements = document.querySelectorAll(".reveal");
 const revealObserver = new IntersectionObserver(
   (entries) => {
@@ -49,7 +49,6 @@ const revealObserver = new IntersectionObserver(
 
 revealElements.forEach((el) => revealObserver.observe(el));
 
-// 3. Lọc các bài tập từ Bài 1 đến Bài 6
 function filterProjects(category, btnElement) {
   document
     .querySelectorAll(".filter-btn")
@@ -66,7 +65,7 @@ function filterProjects(category, btnElement) {
   });
 }
 
-// 4. Mở / Đóng ảnh phóng to (Lightbox)
+
 function openLightbox(src) {
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lightboxImg");
@@ -78,7 +77,6 @@ function closeLightbox() {
   document.getElementById("lightbox").classList.remove("open");
 }
 
-// 5. Chuyển đổi chế độ Sáng / Tối (Dark / Light Mode)
 const themeToggle = document.getElementById("themeToggle");
 const htmlEl = document.documentElement;
 
